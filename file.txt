@@ -1,3 +1,5 @@
 t version control is adistributed system that tracks changes to code,enabling fast,reliable and collabrative sofware development.unlike centralized tools git allows developers to work asynchronously with 
-full local repositories and seamless branching work flows
+full local repositories and seamless branching work flows.
+branches are parllel version of project.allows to work on different features and work independently without effecting main project.
+
 
